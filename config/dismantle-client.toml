@@ -1,0 +1,3 @@
+#Also save a regular Create schematic when saving an area with a Dismantling Schematic and Quill.
+#The extra file can be loaded at Create's Schematic Table to rebuild the selected area.
+saveCreateSchematic = true

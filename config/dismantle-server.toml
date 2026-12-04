@@ -1,0 +1,17 @@
+#Maximum compressed dismantling schematic size in KiB.
+#Checked when loading a file at the Dismantling Schematic Table and when receiving its metadata.
+#The decompressed metadata has a separate internal safety limit.
+# Default: 256
+# Range: 16 ~ 1024
+maxSchematicSizeKiB = 256
+
+[cannon]
+	#Gunpowder consumption relative to the Create Schematicannon.
+	#1 uses the same amount as Create. 4 uses approximately four times as much. Fuel is rounded to whole shots.
+	# Default: 4
+	# Range: 1 ~ 64
+	gunpowderMultiplier = 4
+	#Blocks the Dismantlecannon skips in every mode, including fluid removal.
+	#Use block IDs or prefix a block tag with #.
+	#Example: ["minecraft:enchanting_table", "#minecraft:shulker_boxes"]
+	ignoredBlocks = []

@@ -8,13 +8,13 @@ variable {
 
 variable {
   name = music_angle
-  value = 137.1999999999965
+  value = 297.3999999999991
   reset_on_launch = false
 }
 
 variable {
   name = widget
-  value = 0
+  value = 1
   reset_on_launch = false
 }
 

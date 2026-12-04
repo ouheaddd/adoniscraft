@@ -2837,6 +2837,34 @@
     "maxWaterDepth": 59,
     "implosionChance": 0.39013878
   },
+  "amendments:mcwlights/wall_bell_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "amendments:mcwlights/wall_chain_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "amendments:mcwlights/wall_covered_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "amendments:mcwlights/wall_cross_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "amendments:mcwlights/wall_festive_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "amendments:mcwlights/wall_striped_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "amendments:mcwlights/wall_tavern_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
   "amendments:meadow/wall_oil_lantern": {
     "maxWaterDepth": 54,
     "implosionChance": 0.27459225
@@ -51428,6 +51456,2278 @@
   "luminous_nether:withered_wood": {
     "maxWaterDepth": 41,
     "implosionChance": 0.39013878
+  },
+  "mctabletop:game_chair": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mctabletop:large_game_table": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mctabletop:small_game_table": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwdoors:acacia_bamboo_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_bark_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_barn_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_barn_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_beach_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_classic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_cottage_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_four_panel_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_japanese2_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:acacia_japanese_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:acacia_modern_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_mystic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_nether_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_paper_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_stable_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_stable_head_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_swamp_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_waffle_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_western_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:acacia_whispering_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_bark_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_barn_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_barn_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_beach_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_classic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_cottage_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_four_panel_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_japanese2_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:bamboo_japanese_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:bamboo_modern_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_mystic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_nether_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_paper_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_stable_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_stable_head_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_swamp_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_tropical_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_waffle_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_western_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:bamboo_whispering_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_bamboo_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_bark_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_barn_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_barn_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_beach_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_classic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_cottage_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_four_panel_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_japanese2_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:birch_japanese_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:birch_modern_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_mystic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_nether_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_stable_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_stable_head_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_swamp_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_tropical_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_waffle_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_western_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:birch_whispering_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_bamboo_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_bark_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_barn_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_barn_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_beach_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_classic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_cottage_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_four_panel_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_japanese2_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:cherry_japanese_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:cherry_modern_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_mystic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_nether_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_paper_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_stable_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_stable_head_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_swamp_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_tropical_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_western_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:cherry_whispering_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_bamboo_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_barn_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_barn_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_beach_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_classic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_cottage_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_four_panel_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_japanese2_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:crimson_japanese_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:crimson_modern_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_mystic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_paper_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_stable_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_stable_head_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_stem_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_swamp_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_tropical_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_waffle_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_western_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:crimson_whispering_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_bamboo_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_bark_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_barn_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_barn_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_beach_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_classic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_cottage_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_japanese2_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:dark_oak_japanese_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:dark_oak_modern_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_mystic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_nether_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_paper_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_stable_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_stable_head_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_swamp_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_tropical_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_waffle_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_western_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:dark_oak_whispering_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:garage_black_door": {
+    "maxWaterDepth": 83,
+    "implosionChance": 0.27082404
+  },
+  "mcwdoors:garage_gray_door": {
+    "maxWaterDepth": 83,
+    "implosionChance": 0.27082404
+  },
+  "mcwdoors:garage_silver_door": {
+    "maxWaterDepth": 83,
+    "implosionChance": 0.27082404
+  },
+  "mcwdoors:garage_white_door": {
+    "maxWaterDepth": 83,
+    "implosionChance": 0.27082404
+  },
+  "mcwdoors:iron_portcullis": {
+    "maxWaterDepth": 83,
+    "implosionChance": 0.27082404
+  },
+  "mcwdoors:jail_door": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.33637056
+  },
+  "mcwdoors:jungle_bamboo_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_bark_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_barn_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_barn_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_classic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_cottage_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_four_panel_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_japanese2_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:jungle_japanese_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:jungle_modern_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_mystic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_nether_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_paper_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_stable_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_stable_head_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_swamp_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_tropical_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_waffle_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_western_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:jungle_whispering_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_bamboo_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_bark_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_barn_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_barn_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_beach_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_classic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_cottage_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_four_panel_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_japanese2_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:mangrove_japanese_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:mangrove_modern_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_mystic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_nether_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_paper_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_stable_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_stable_head_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_tropical_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_waffle_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_western_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:mangrove_whispering_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:metal_door": {
+    "maxWaterDepth": 99,
+    "implosionChance": 0.17082405
+  },
+  "mcwdoors:metal_hospital_door": {
+    "maxWaterDepth": 99,
+    "implosionChance": 0.17082405
+  },
+  "mcwdoors:metal_reinforced_door": {
+    "maxWaterDepth": 99,
+    "implosionChance": 0.17082405
+  },
+  "mcwdoors:metal_warning_door": {
+    "maxWaterDepth": 99,
+    "implosionChance": 0.17082405
+  },
+  "mcwdoors:metal_windowed_door": {
+    "maxWaterDepth": 99,
+    "implosionChance": 0.17082405
+  },
+  "mcwdoors:oak_bamboo_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_bark_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_barn_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_barn_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_beach_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_cottage_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_four_panel_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_japanese2_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:oak_japanese_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:oak_modern_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_mystic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_nether_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_paper_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_stable_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_stable_head_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_swamp_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_tropical_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_waffle_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_western_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:oak_whispering_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:sliding_glass_door": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwdoors:spruce_bamboo_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_bark_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_barn_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_barn_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_beach_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_classic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_four_panel_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_japanese2_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:spruce_japanese_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:spruce_modern_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_mystic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_nether_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_paper_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_stable_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_stable_head_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_swamp_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_tropical_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_waffle_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_western_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:spruce_whispering_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:store_door": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwdoors:warped_bamboo_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_barn_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_barn_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_beach_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_classic_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_cottage_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_four_panel_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_japanese2_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:warped_japanese_door": {
+    "maxWaterDepth": 34,
+    "implosionChance": 0.4556853
+  },
+  "mcwdoors:warped_modern_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_nether_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_paper_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_stable_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_stable_head_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_stem_glass_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_swamp_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_tropical_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_waffle_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_western_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:warped_whispering_door": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.31137055
+  },
+  "mcwdoors:wooden_portcullis": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:acacia_curved_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:acacia_hedge": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
+  },
+  "mcwfences:acacia_highley_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:acacia_horse_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:acacia_picket_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:acacia_pyramid_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:acacia_stockade_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:acacia_wired_fence": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwfences:acorn_metal_fence": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:andesite_grass_topped_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:andesite_pillar_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:andesite_railing_gate": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:azalea_hedge": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
+  },
+  "mcwfences:bamboo_curved_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:bamboo_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:bamboo_highley_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:bamboo_horse_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:bamboo_picket_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:bamboo_pyramid_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:bamboo_stockade_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:bamboo_wired_fence": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwfences:bastion_metal_fence": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:bastion_metal_fence_gate": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:birch_curved_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:birch_hedge": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
+  },
+  "mcwfences:birch_highley_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:birch_horse_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:birch_picket_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:birch_pyramid_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:birch_stockade_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:birch_wired_fence": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwfences:blackstone_brick_railing_gate": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:blackstone_grass_topped_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:blackstone_pillar_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:blackstone_railing_gate": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:cathedral_metal_fence": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:cherry_curved_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:cherry_hedge": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
+  },
+  "mcwfences:cherry_highley_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:cherry_horse_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:cherry_picket_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:cherry_pyramid_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:cherry_stockade_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:cherry_wired_fence": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwfences:crimson_curved_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:crimson_highley_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:crimson_horse_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:crimson_picket_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:crimson_pyramid_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:crimson_stockade_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:crimson_wired_fence": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwfences:curved_metal_fence": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:curved_metal_fence_gate": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:dark_oak_curved_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:dark_oak_hedge": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
+  },
+  "mcwfences:dark_oak_highley_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:dark_oak_horse_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:dark_oak_picket_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:dark_oak_pyramid_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:dark_oak_stockade_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:dark_oak_wired_fence": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwfences:deepslate_brick_grass_topped_wall": {
+    "maxWaterDepth": 80,
+    "implosionChance": 0.25540897
+  },
+  "mcwfences:deepslate_brick_pillar_wall": {
+    "maxWaterDepth": 80,
+    "implosionChance": 0.25540897
+  },
+  "mcwfences:deepslate_brick_railing_gate": {
+    "maxWaterDepth": 57,
+    "implosionChance": 0.23040898
+  },
+  "mcwfences:deepslate_grass_topped_wall": {
+    "maxWaterDepth": 80,
+    "implosionChance": 0.25540897
+  },
+  "mcwfences:deepslate_pillar_wall": {
+    "maxWaterDepth": 80,
+    "implosionChance": 0.25540897
+  },
+  "mcwfences:deepslate_railing_gate": {
+    "maxWaterDepth": 54,
+    "implosionChance": 0.25540897
+  },
+  "mcwfences:diorite_grass_topped_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:diorite_pillar_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:diorite_railing_gate": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:double_curved_metal_fence": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:end_brick_grass_topped_wall": {
+    "maxWaterDepth": 86,
+    "implosionChance": 0.2197415
+  },
+  "mcwfences:end_brick_pillar_wall": {
+    "maxWaterDepth": 86,
+    "implosionChance": 0.2197415
+  },
+  "mcwfences:end_brick_railing_gate": {
+    "maxWaterDepth": 58,
+    "implosionChance": 0.2197415
+  },
+  "mcwfences:expanded_mesh_metal_fence": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:flowering_azalea_hedge": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
+  },
+  "mcwfences:fortress_metal_fence": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:gothic_metal_fence": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:granite_grass_topped_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:granite_pillar_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:granite_railing_gate": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:guardian_metal_fence": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:iron_cheval_de_frise": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwfences:jungle_curved_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:jungle_hedge": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
+  },
+  "mcwfences:jungle_highley_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:jungle_horse_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:jungle_picket_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:jungle_pyramid_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:jungle_stockade_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:jungle_wired_fence": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwfences:majestic_metal_fence_gate": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:mangrove_curved_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:mangrove_hedge": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
+  },
+  "mcwfences:mangrove_highley_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:mangrove_horse_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:mangrove_picket_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:mangrove_pyramid_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:mangrove_stockade_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:mangrove_wired_fence": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwfences:mesh_metal_fence": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:mesh_metal_fence_gate": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:modern_andesite_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:modern_blackstone_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:modern_deepslate_brick_wall": {
+    "maxWaterDepth": 84,
+    "implosionChance": 0.23040898
+  },
+  "mcwfences:modern_deepslate_wall": {
+    "maxWaterDepth": 80,
+    "implosionChance": 0.25540897
+  },
+  "mcwfences:modern_diorite_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:modern_end_brick_wall": {
+    "maxWaterDepth": 86,
+    "implosionChance": 0.2197415
+  },
+  "mcwfences:modern_granite_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:modern_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "mcwfences:modern_nether_brick_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "mcwfences:modern_prismarine_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:modern_quartz_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:modern_red_sandstone_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:modern_sandstone_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:modern_stone_brick_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:mud_brick_grass_topped_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "mcwfences:mud_brick_pillar_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "mcwfences:mud_brick_railing_gate": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "mcwfences:nether_brick_grass_topped_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "mcwfences:nether_brick_pillar_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "mcwfences:nether_brick_railing_gate": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.30540898
+  },
+  "mcwfences:oak_curved_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:oak_hedge": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
+  },
+  "mcwfences:oak_highley_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:oak_horse_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:oak_picket_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:oak_pyramid_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:oak_stockade_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:oak_wired_fence": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwfences:ornate_metal_fence": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:panelled_metal_fence": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:panelled_metal_fence_gate": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:prismarine_grass_topped_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:prismarine_pillar_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:prismarine_railing_gate": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:quartz_grass_topped_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:quartz_pillar_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:quartz_railing_gate": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:railing_andesite_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:railing_blackstone_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:railing_deepslate_brick_wall": {
+    "maxWaterDepth": 84,
+    "implosionChance": 0.23040898
+  },
+  "mcwfences:railing_deepslate_wall": {
+    "maxWaterDepth": 80,
+    "implosionChance": 0.25540897
+  },
+  "mcwfences:railing_diorite_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:railing_end_brick_wall": {
+    "maxWaterDepth": 86,
+    "implosionChance": 0.2197415
+  },
+  "mcwfences:railing_granite_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:railing_mud_brick_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.38637057
+  },
+  "mcwfences:railing_nether_brick_wall": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
+  },
+  "mcwfences:railing_prismarine_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:railing_quartz_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:railing_red_sandstone_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:railing_sandstone_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:railing_stone_brick_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:red_sandstone_grass_topped_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:red_sandstone_pillar_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:red_sandstone_railing_gate": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:sandstone_grass_topped_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:sandstone_pillar_wall": {
+    "maxWaterDepth": 41,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:sandstone_railing_gate": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.50122136
+  },
+  "mcwfences:spruce_curved_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:spruce_hedge": {
+    "maxWaterDepth": 18,
+    "implosionChance": 0.57176787
+  },
+  "mcwfences:spruce_highley_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:spruce_horse_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:spruce_picket_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:spruce_pyramid_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:spruce_stockade_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:spruce_wired_fence": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwfences:stone_brick_railing_gate": {
+    "maxWaterDepth": 47,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:stone_grass_topped_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:stone_pillar_wall": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "mcwfences:twilight_metal_fence": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:vintage_metal_fence": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:warped_curved_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:warped_highley_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:warped_horse_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:warped_picket_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:warped_pyramid_gate": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:warped_stockade_fence": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.36137056
+  },
+  "mcwfences:warped_wired_fence": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwfences:wooden_cheval_de_frise": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:acacia_ceiling_fan_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:acacia_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:bamboo_tiki_torch": {
+    "maxWaterDepth": 26,
+    "implosionChance": 0.50568527
+  },
+  "mcwlights:bell_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:bell_wall_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:birch_ceiling_fan_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:birch_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:black_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:black_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:black_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:blue_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:blue_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:blue_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:brown_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:brown_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:brown_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:chain_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:chain_wall_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:cherry_ceiling_fan_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:cherry_tiki_torch": {
+    "maxWaterDepth": 26,
+    "implosionChance": 0.50568527
+  },
+  "mcwlights:classic_street_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:copper_candle_holder": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:copper_chain": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.15540898
+  },
+  "mcwlights:copper_chandelier": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:copper_double_candle_holder": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:copper_low_candle_holder": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:copper_small_chandelier": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:copper_triple_candle_holder": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:copper_wall_candle_holder": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:covered_garden_light": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:covered_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:covered_wall_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:crimson_ceiling_fan_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:crimson_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:cross_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:cross_wall_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:cyan_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:cyan_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:cyan_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:dark_oak_ceiling_fan_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:dark_oak_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:double_street_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:festive_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:festive_wall_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:framed_torch": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "mcwlights:garden_light": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:glowstone_slab": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:golden_candle_holder": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:golden_chain": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.15540898
+  },
+  "mcwlights:golden_chandelier": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:golden_double_candle_holder": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:golden_low_candle_holder": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:golden_small_chandelier": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:golden_triple_candle_holder": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:golden_wall_candle_holder": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:gray_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:gray_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:gray_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:green_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:green_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:green_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:iron_candle_holder": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:iron_chandelier": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:iron_double_candle_holder": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:iron_framed_torch": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "mcwlights:iron_low_candle_holder": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:iron_small_chandelier": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:iron_triple_candle_holder": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:iron_wall_candle_holder": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:jungle_ceiling_fan_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:jungle_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:lava_lamp": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:light_blue_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:light_blue_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:light_blue_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:light_gray_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:light_gray_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:light_gray_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:lime_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:lime_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:lime_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:magenta_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:magenta_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:magenta_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:mangrove_ceiling_fan_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:mangrove_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:oak_ceiling_fan_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:oak_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:orange_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:orange_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:orange_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:pink_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:pink_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:pink_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:purple_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:purple_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:purple_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:red_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:red_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:red_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:redstone_lamp_slab": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:reinforced_torch": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "mcwlights:round_garden_light": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:rustic_torch": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "mcwlights:sea_lantern_slab": {
+    "maxWaterDepth": 30,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:shroomlight_slab": {
+    "maxWaterDepth": 29,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:soul_acacia_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:soul_bamboo_tiki_torch": {
+    "maxWaterDepth": 26,
+    "implosionChance": 0.50568527
+  },
+  "mcwlights:soul_birch_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:soul_cherry_tiki_torch": {
+    "maxWaterDepth": 26,
+    "implosionChance": 0.50568527
+  },
+  "mcwlights:soul_classic_street_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:soul_crimson_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:soul_dark_oak_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:soul_double_street_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:soul_jungle_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:soul_mangrove_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:soul_oak_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:soul_spruce_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:soul_warped_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:spruce_ceiling_fan_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:spruce_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:square_wall_lamp": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:striped_garden_light": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:striped_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:striped_wall_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:tavern_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:tavern_wall_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:thin_garden_light": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:tower_garden_light": {
+    "maxWaterDepth": 62,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:upgraded_torch": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "mcwlights:wall_lamp": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:wall_lantern": {
+    "maxWaterDepth": 49,
+    "implosionChance": 0.48337093
+  },
+  "mcwlights:warped_ceiling_fan_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:warped_tiki_torch": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:white_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:white_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:white_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:yellow_ceiling_light": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:yellow_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
+  },
+  "mcwlights:yellow_paper_lamp": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.3997237
   },
   "meadow:alpine_birch_leaves": {
     "maxWaterDepth": 18,
