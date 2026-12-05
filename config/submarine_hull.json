@@ -40645,6 +40645,14 @@
     "maxWaterDepth": 400,
     "implosionChance": 0.05
   },
+  "dismantle:dismantling_cannon": {
+    "maxWaterDepth": 178,
+    "implosionChance": 0.05
+  },
+  "dismantle:dismantling_table": {
+    "maxWaterDepth": 45,
+    "implosionChance": 0.3497237
+  },
   "dndecor:amethyst_crushing_wheel": {
     "maxWaterDepth": 47,
     "implosionChance": 0.330409

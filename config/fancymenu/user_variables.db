@@ -8,7 +8,7 @@ variable {
 
 variable {
   name = music_angle
-  value = 297.3999999999991
+  value = 38.300000000000274
   reset_on_launch = false
 }
 

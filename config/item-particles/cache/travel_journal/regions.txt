@@ -1,0 +1,6 @@
+travel_journal:journal	item_particles:journal/fallback/standard_0	0	0	8	8
+travel_journal:journal	item_particles:journal/fallback/standard_1	8	0	8	8
+travel_journal:journal	item_particles:journal/fallback/standard_2	16	0	8	8
+travel_journal:journal	item_particles:journal/fallback/standard_3	24	0	8	8
+travel_journal:journal	item_particles:journal/fallback/standard_4	32	0	8	8
+travel_journal:journal	item_particles:journal/fallback/standard_5	40	0	8	8
